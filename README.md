@@ -13,5 +13,9 @@ What sets T & T Pest Control apart is our commitment to customer satisfaction. W
 Don’t wait until pests take over your property. Call (540) 694–8256 today and schedule your inspection with [T & T Pest Control](https://maps.app.goo.gl/cyLeU3bnfeKpLJgi6) — your trusted local experts for pest inspections in Paterson, NJ.
 
 📍 Address: 325 10th Ave, Paterson, NJ 07514
+
+
 📞 Phone: (540) 694–8256
+
+
 🔗 Google Business Profile: [https://maps.app.goo.gl/cyLeU3bnfeKpLJgi6](https://maps.app.goo.gl/cyLeU3bnfeKpLJgi6)
